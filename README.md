@@ -56,11 +56,11 @@ Works as a normal HD pack with no shader. Bump, shine, and depth need **Iris** p
 
 If POM Depth is at the Complementary default (~0.80), 512/256 height looks like broken geometry. That is a shader setting, not a bad download.
 
-![RP Support = labPBR](docs/shader-rp-support-labpbr.png)
+<img src="docs/shader-rp-support-labpbr.png" alt="RP Support = labPBR" width="480">
 
-![POM Depth 0.35](docs/shader-labpbr-materials.png)
+<img src="docs/shader-labpbr-materials.png" alt="POM Depth 0.35" width="480">
 
-![Generated Normals off](docs/shader-generated-normals-off.png)
+<img src="docs/shader-generated-normals-off.png" alt="Generated Normals off" width="480">
 
 ## Community
 
