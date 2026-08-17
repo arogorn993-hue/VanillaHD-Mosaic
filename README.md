@@ -19,14 +19,19 @@ VanillaHD Mosaic is a **free, open-source** HD pack so people are not stuck behi
 
 Get playable zips from **[Releases](https://github.com/arogorn993-hue/VanillaHD-Mosaic/releases)** (and later CurseForge / Modrinth).
 
-| File | What you get | Typical host |
-|---|---|---|
-| **VanillaHDMosaic-256-lite-pbr.zip** | HD **blocks** + LabPBR. Everything else stays vanilla. | Featured (Modrinth + CurseForge) |
-| VanillaHDMosaic-256-lite.zip | 256 blocks, color only | Both |
-| VanillaHDMosaic-256-max.zip | Full 256 pack, color only | Both |
-| VanillaHDMosaic-512-lite.zip | 512 blocks, color only | Both |
-| VanillaHDMosaic-512-lite-pbr.zip | 512 blocks + LabPBR | CurseForge / GitHub |
-| 256 max PBR, hybrid, 512 max | Full trees / mixed res | GitHub Releases (large) |
+| File | What you get |
+|---|---|
+| **VanillaHDMosaic-256-lite-pbr.zip** | HD **blocks** + LabPBR. Everything else stays vanilla. Featured. |
+| VanillaHDMosaic-256-lite.zip | 256 blocks, color only |
+| VanillaHDMosaic-256-max.zip | Full 256 pack, color only |
+| VanillaHDMosaic-256-max-pbr.zip | Full 256 pack + LabPBR |
+| VanillaHDMosaic-512-lite.zip | 512 blocks, color only |
+| VanillaHDMosaic-512-lite-pbr.zip | 512 blocks + LabPBR |
+| VanillaHDMosaic-hybrid-max.zip | 512 blocks + 256 everything else, color only |
+| VanillaHDMosaic-hybrid-max-pbr.zip | 512 blocks + 256 everything else + LabPBR |
+| VanillaHDMosaic-512-max.zip | Full 512 pack, color only |
+
+`512-max-pbr` is ~2.5 GB, so it is not on GitHub (2 GB file limit). Use **hybrid-max-pbr** or **512-lite-pbr**.
 
 - **Lite** = blocks only.
 - **Max** = blocks, items, entities, GUI, etc.

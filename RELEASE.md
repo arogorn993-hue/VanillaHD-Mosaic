@@ -2,26 +2,36 @@
 
 Free open HD labPBR resource pack for Minecraft 26.2.
 
+**Start here:** `VanillaHDMosaic-256-lite-pbr.zip` — 256 blocks + LabPBR. That is the playable featured download.
+
+Do not git-clone the textures. Use these zip attachments.
+
 ## Downloads
 
-**Start here:** `VanillaHDMosaic-256-lite-pbr.zip` — 256 blocks + LabPBR.
+| File | What you get | Size (approx.) |
+|---|---|---|
+| **VanillaHDMosaic-256-lite-pbr.zip** | 256 **blocks** + LabPBR. Everything else stays vanilla. | 254 MB |
+| VanillaHDMosaic-256-lite.zip | 256 blocks, color only | 107 MB |
+| VanillaHDMosaic-256-max.zip | Full 256 pack, color only | 445 MB |
+| VanillaHDMosaic-256-max-pbr.zip | Full 256 pack + LabPBR | 890 MB |
+| VanillaHDMosaic-512-lite.zip | 512 blocks, color only | 407 MB |
+| VanillaHDMosaic-512-lite-pbr.zip | 512 blocks + LabPBR | 720 MB |
+| VanillaHDMosaic-hybrid-max.zip | 512 blocks + 256 everything else, color only | 744 MB |
+| VanillaHDMosaic-hybrid-max-pbr.zip | 512 blocks + 256 everything else + LabPBR | 1.4 GB |
+| VanillaHDMosaic-512-max.zip | Full 512 pack, color only | 1.5 GB |
 
-| File | Notes |
-|---|---|
-| VanillaHDMosaic-256-lite-pbr.zip | Featured |
-| VanillaHDMosaic-256-lite.zip | Blocks only, no PBR |
-| VanillaHDMosaic-256-max.zip | Full 256, color only |
-| VanillaHDMosaic-512-lite.zip | 512 blocks, color only |
-| VanillaHDMosaic-512-lite-pbr.zip | 512 blocks + LabPBR (heavy) |
+`VanillaHDMosaic-512-max-pbr.zip` is about **2.5 GB**, over GitHub’s 2 GB attachment limit. Use **hybrid-max-pbr** or **512-lite-pbr** instead. **512 max PBR** also often fails to reload on 12 GB cards with Complementary.
 
-Larger variants (256 max PBR, hybrid, 512 max) attach here when zipped.
+- **Lite** = blocks only.
+- **Max** = blocks, items, entities, GUI, etc.
+- **Hybrid max** = 512 blocks + 256 everything else.
 
 ## Shaders
 
-Complementary Reimagined: **RP Support = labPBR**, **POM Depth = 0.35**, **Generated Normals off**.
+Complementary Reimagined: **RP Support = labPBR (RP Required)**, **Generated Normals off**, **Coated Textures off**, **POM on**, **POM Depth = 0.35**.
 
 ## Notes
 
-AI-generated albedos (Klein 4B, Apache-2.0). Unofficial fan pack — not Mojang/Microsoft.
+AI-generated albedos (FLUX.2 Klein 4B, Apache-2.0). LabPBR `_n` / `_s` maps are deterministic. Unofficial fan pack — not Mojang/Microsoft.
 
 If this is useful, [buy me a coffee](https://buymeacoffee.com/arogorn993hue) — optional.
