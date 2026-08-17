@@ -30,14 +30,13 @@ Get playable zips from **[Releases](https://github.com/arogorn993-hue/VanillaHD-
 | VanillaHDMosaic-hybrid-max.zip | 512 blocks + 256 everything else, color only |
 | VanillaHDMosaic-hybrid-max-pbr.zip | 512 blocks + 256 everything else + LabPBR |
 | VanillaHDMosaic-512-max.zip | Full 512 pack, color only |
+| VanillaHDMosaic-512-max-pbr.7z.001 + `.002` | Full 512 pack + LabPBR. Download **both** parts. |
 
-`512-max-pbr` is ~2.5 GB, so it is not on GitHub (2 GB file limit). Use **hybrid-max-pbr** or **512-lite-pbr**.
+`512-max-pbr` is split because a single zip is ~2.5 GB (GitHub’s limit is 2 GB). Download both `.7z.001` and `.7z.002` into the same folder, extract with 7-Zip, then put the `VanillaHDMosaic-512-max-pbr` folder in `resourcepacks`. **512 max PBR** often fails to reload on 12 GB cards with Complementary — prefer **512 lite PBR** or **hybrid max PBR** for play.
 
 - **Lite** = blocks only.
 - **Max** = blocks, items, entities, GUI, etc.
 - **Hybrid max** = 512 blocks + 256 everything else.
-
-**512 max PBR** needs a lot of VRAM (12 GB cards often fail the reload, especially with Complementary). Prefer **512 lite PBR** or **hybrid max PBR** for play.
 
 ## Shaders
 

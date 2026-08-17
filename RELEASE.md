@@ -19,8 +19,10 @@ Do not git-clone the textures. Use these zip attachments.
 | VanillaHDMosaic-hybrid-max.zip | 512 blocks + 256 everything else, color only | 744 MB |
 | VanillaHDMosaic-hybrid-max-pbr.zip | 512 blocks + 256 everything else + LabPBR | 1.4 GB |
 | VanillaHDMosaic-512-max.zip | Full 512 pack, color only | 1.5 GB |
+| VanillaHDMosaic-512-max-pbr.7z.001 | Full 512 pack + LabPBR, part 1 of 2 | 1.9 GB |
+| VanillaHDMosaic-512-max-pbr.7z.002 | Part 2 of 2 — keep next to `.001` | 543 MB |
 
-`VanillaHDMosaic-512-max-pbr.zip` is about **2.5 GB**, over GitHub’s 2 GB attachment limit. Use **hybrid-max-pbr** or **512-lite-pbr** instead. **512 max PBR** also often fails to reload on 12 GB cards with Complementary.
+`512-max-pbr` is split (GitHub 2 GB limit). Download **both** 7-Zip parts into the same folder, extract the `.001` file, then copy the `VanillaHDMosaic-512-max-pbr` folder into `resourcepacks`. **512 max PBR** often fails to reload on 12 GB cards with Complementary — prefer **hybrid-max-pbr** or **512-lite-pbr** for play.
 
 - **Lite** = blocks only.
 - **Max** = blocks, items, entities, GUI, etc.
