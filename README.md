@@ -9,7 +9,6 @@
 
 VanillaHD Mosaic is a **free, open-source** HD pack so people are not stuck behind a paywall for high-res PBR. Optional support is welcome; the pack is not gated.
 
-**This pack includes AI-generated textures** (FLUX.2 Klein 4B, Apache-2.0). LabPBR `_n` / `_s` maps are deterministic, not a second model pass.
 
 ![Village with Complementary labPBR](docs/ingame-villagers.jpg)
 
@@ -89,5 +88,6 @@ Apache-2.0 — see [LICENSE](LICENSE) and [NOTICE](NOTICE).
 Unofficial Minecraft fan project. Not affiliated with Mojang Studios or Microsoft.
 
 ## Support
+**This pack includes AI-generated textures** (FLUX.2 Klein 4B, Apache-2.0). LabPBR `_n` / `_s` maps are deterministic, not a second model pass.
 
 If VanillaHD Mosaic is useful to you, [buy me a coffee](https://buymeacoffee.com/arogorn993hue) — totally optional, but appreciated.
