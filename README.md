@@ -13,6 +13,12 @@ VanillaHD Mosaic is a **free, open-source** HD pack so people are not stuck behi
 
 ![Village with Complementary labPBR](docs/ingame-villagers.jpg)
 
+![Lakeside forest with Complementary labPBR](docs/ingame-lakeside.jpg)
+
+![Oak log and vines with Complementary labPBR](docs/ingame-oak-log.jpg)
+
+![Stone cliffs with Complementary labPBR](docs/ingame-cliffs.jpg)
+
 ![Vanilla 16 vs VanillaHD Mosaic](docs/compare-sheet.png)
 
 ## Downloads
@@ -30,9 +36,9 @@ Get playable zips from **[Releases](https://github.com/arogorn993-hue/VanillaHD-
 | VanillaHDMosaic-hybrid-max.zip | 512 blocks + 256 everything else, color only |
 | VanillaHDMosaic-hybrid-max-pbr.zip | 512 blocks + 256 everything else + LabPBR |
 | VanillaHDMosaic-512-max.zip | Full 512 pack, color only |
-| VanillaHDMosaic-512-max-pbr.7z.001 + `.002` | Full 512 pack + LabPBR. Download **both** parts. |
+| VanillaHDMosaic-512-max-pbr.zip | Full 512 pack + LabPBR |
 
-`512-max-pbr` is split because a single zip is ~2.5 GB (GitHub’s limit is 2 GB). Download both `.7z.001` and `.7z.002` into the same folder, extract with 7-Zip, then put the `VanillaHDMosaic-512-max-pbr` folder in `resourcepacks`. **512 max PBR** often fails to reload on 12 GB cards with Complementary — prefer **512 lite PBR** or **hybrid max PBR** for play.
+**512 max PBR** often fails to reload on 12 GB cards with Complementary — prefer **512 lite PBR** or **hybrid max PBR** for play.
 
 - **Lite** = blocks only.
 - **Max** = blocks, items, entities, GUI, etc.
@@ -56,9 +62,12 @@ Works as a normal HD pack with no shader. Bump, shine, and depth need **Iris** p
 | **POM Quality** | 128 |
 | **POM Distance** | 48 |
 | **POM on Cutout** | Off |
+| **POM Lighting Mode** | **Smooth** (not Sharp) |
 | **Directional Blocklight** | Off |
 
 If POM Depth is at the Complementary default (~0.80), 512/256 height looks like broken geometry. That is a shader setting, not a bad download.
+
+Sharp POM lighting shades POM walls by world-facing direction. U-flipped door leaves then look like two different woods — use Smooth.
 
 <img src="docs/shader-rp-support-labpbr.png" alt="RP Support = labPBR" width="480">
 
